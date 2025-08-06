@@ -1,0 +1,97 @@
+# BirdGaze
+
+**BirdGaze** is a Kotlin-based Android mobile app that enables bird watchers to identify birds using image classification and explore bird hotspots using the eBird 2.0 API. It integrates geolocation, Firebase, and machine learning to enhance the bird-watching experience.
+
+![BirdGaze Screenshot](/images/ebird%20api%202.0.PNG)
+
+## 📱 Platform
+- Android (Built in Android Studio using Kotlin)
+
+## 🔗 Project Links
+- **GitHub:** [BirdGaze on GitHub](https://github.com/Keamo0713/BirdGaze)
+- **Live Demo:** Not available (installable Android app)
+
+## 🛠 Technologies Used
+- Kotlin (Android)
+- Firebase Authentication & Realtime Database
+- Google Maps SDK
+- eBird 2.0 API
+- ML Kit (Image Classification)
+- Android Location Services
+
+---
+
+## 📦 Release Notes - Version [1] (14/11/2023)
+
+### 🔄 New Features
+- Firebase integration is now used for storing all app data securely.
+
+### 🐦 Features
+
+#### Bird Observations
+- Log and view bird observations within the app.
+- Observations appear as green markers on the map.
+- Tapping a marker shows detailed information about the bird.
+
+#### Bird Hotspots
+- Discover bird-rich areas through integration with the eBird 2.0 API.
+- Hotspots filtered based on user’s max distance preference.
+
+#### In-App Challenges
+- Participate in bird-spotting challenges.
+- Mark off birds from curated lists as you find them.
+
+#### Firebase Integration
+- Secure login and registration via Firebase Authentication.
+- Observations, challenges, and user data stored in Firebase Realtime Database.
+
+#### Location-Based Features
+- See distance to bird observation points.
+- Blue route lines provide direction to observations.
+
+---
+
+## 🧠 Enhancements
+
+### User Interface
+- Streamlined and modern UI for improved experience.
+- Navigation is now more intuitive.
+
+### Search Feature
+- Search bar allows users to find locations.
+- Map centers and zooms in on searched places.
+
+---
+
+## 🐞 Bug Fixes
+
+### Location Accuracy
+- Fixed GPS accuracy issues.
+- Resolved bugs with route and distance displays.
+
+### Hotspot Display
+- Hotspots now load and display reliably.
+- Icon movement bugs on map are fixed.
+
+### Hotspot Visibility
+- Fixed issue where hotspots would not show based on distance filter.
+
+---
+
+## 🎯 How to Use Additional Features
+- Explore the **Challenges** section to track bird-spotting goals.
+- Tap the **Observations** tab to log bird sightings with location.
+- Use the **Hotspots** feature to discover birding spots using eBird API.
+
+---
+
+## ⚠️ Known Issues
+- Occasionally, map icons may shift position. A fix is in progress.
+
+---
+
+## 💬 Feedback
+
+We welcome suggestions and contributions! Open an issue or a pull request on GitHub.
+
+**Thank you for using BirdGaze — Happy Bird Watching!** 🐦
